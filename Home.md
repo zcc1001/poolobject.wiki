@@ -1,4 +1,4 @@
-Autor: Miguel Ángel Jódar de la Torre
+
 Informe de Medición: Caso de Estudio Pool Object
 1. Introducción y Objetivos
 Este documento recoge la caracterización y evaluación del producto software y el proceso colaborativo seguido para el desarrollo de una batería de pruebas unitarias.
