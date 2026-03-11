@@ -1,11 +1,12 @@
-|                            | Codacy | Codebeat | Code Climate | SonarQube |
-|----------------------------|--------|----------|--------------|-----------|
-| Nombre medida1	         |        | 	     |		        |	        | 
-| Nombre medida2	         |        | 	     |		        |	        | 
-| Nombre medida3	         |        | 	     |		        |	        | 
-| Nombre medida4	         |        | 	     |		        |	        | 
-| Nombre medida5	         |        | 	     |		        |	        | 
-| Nombre medida6	         |        | 	     |		        |	        | 
-| Nombre medida7	         |        | 	     |		        |	        | 
+|                                                      | Codacy                                                                                | Codebeat | Code Climate | SonarQube                                                                                          |
+| ---------------------------------------------------- | ------------------------------------------------------------------------------------- | -------- | ------------ | -------------------------------------------------------------------------------------------------- |
+| Lenguajes de programación                            | [49](https://docs.codacy.com/getting-started/supported-languages-and-tools/)          |          |              | [33](https://docs.sonarsource.com/sonarqube-server/10.8/analyzing-source-code/languages/overview/) |
+| Herramienta accesible desde la nube                  | [1](https://docs.codacy.com/repositories-configure/local-analysis/client-side-tools/) |          |              | [1](https://www.sonarsource.com/products/sonarqube/downloads/)                                     |
+| Exportación de resultados                            | 0                                                                                     |          |              | [1](https://community.sonarsource.com/t/export-the-scan-report-of-a-project/11133/3)               |
+| Número de métricas de código que calcula             | [5](https://docs.codacy.com/faq/code-analysis/which-metrics-does-codacy-calculate/)   |          |              | [55](https://docs.sonarsource.com/sonarqube-cloud/digging-deeper/metric-definitions/)              |
+| Número de características ISO/IEC 25000              | [8](https://docs.codacy.com/organizations/using-coding-standards/)                    |          |              | [8](https://docs.sonarsource.com/sonarqube-cloud/)                                                 |
+| Configuración de reglas/issue/heurísticas de calidad | [1](https://docs.codacy.com/repositories-configure/codacy-configuration-file/)        |          |              | [1](https://docs.sonarsource.com/sonarqube-cloud/digging-deeper/rules/)                            |
+| Tipo de licencia                                     | [Gratis/Pago](https://docs.codacy.com/organizations/changing-your-plan-and-billing/)  |          |              | [Limitado/Pago](https://www.sonarsource.com/plans-and-pricing/)                                    |
+|                                                      |                                                                                       |          |              |                                                                                                    |
 
-** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
+** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo.
