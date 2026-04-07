@@ -14,7 +14,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLLOC   |
 |------------------|---------|---------|---------|---------|---------|---------|----------|
-|  Ricardo Sevilla Soba                |         |         |         |         |         |         |          |
+|  Ricardo Sevilla Soba                |     4-19    |    3-15     |    0-4     |    0-2     |    0-3     |     0-0    |    22-96,25      |
 |                  |         |         |         |         |         |         |          |
 |                  |         |         |         |         |         |         |          |
 |                  |         |         |         |         |         |         |          |
