@@ -4,7 +4,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 ### Métricas de paquetes
 | Nombre apellidos |    NA    |   NCL    |   NM    |   TLLOC   |
 |------------------|----------|----------|---------|-----------|
-|  Ricardo Sevilla Soba                |          |          |         |           |
+|  Ricardo Sevilla Soba                |     0-0     |    0-1    |     2-24    |      2-7     |
 |                  |          |          |         |           |
 |                  |          |          |         |           |
 |                  |          |          |         |           |
