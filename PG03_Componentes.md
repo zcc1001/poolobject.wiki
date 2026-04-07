@@ -33,7 +33,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Alumno4/Grupo4   | Componente 41                                        |              |
+| Ricardo Sevilla/Grupo4   | Shopizer                                       |              |
 | Alumno4/Grupo4   | Componente 42                                        |              |
 | Alumno4/Grupo4   | Componente 43                                        |              |
 | Alumno4/Grupo4   | Componente 44                                        |              |
