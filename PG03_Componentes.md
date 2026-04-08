@@ -34,7 +34,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
 | Ricardo Sevilla/Grupo4   | Shopizer - sm-core                                       |   21209           |
-| Miguel Ángel Jódar de la Torre/Grupo4   | Broadleaf Commerce - broadlef-framework                                        | 169399             |
+| Miguel Ángel Jódar de la Torre/Grupo4   | Broadleaf Commerce es un framework de e-commerce de grado empresarial basado en Java y Spring. Se ha analizado específicamente el módulo broadleaf-framework, que gestiona la lógica de negocio principal del sistema: catálogos, pedidos y persistencia de datos.                                       | 169399             |
 | Alumno4/Grupo4   | Componente 43                                        |              |
 | Alumno4/Grupo4   | Componente 44                                        |              |
 |------------------|------------------------------------------------------|--------------|
