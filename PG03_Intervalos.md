@@ -5,7 +5,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Nombre apellidos |    NA    |   NCL    |   NM    |   TLLOC   |
 |------------------|----------|----------|---------|-----------|
 |  Ricardo Sevilla Soba                |     0-0     |    0-1    |     2-24    |      2-7     |
-|              Miguel Ángel Jódar de la Torre    |          |          |         |           |
+|              Miguel Ángel Jódar de la Torre    |   0-0       |     1-5     |   2-36      |     65,75-672      |
 |            Guillermo      |          |          |         |           |
 |                  |          |          |         |           |
 
