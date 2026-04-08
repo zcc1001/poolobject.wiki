@@ -30,7 +30,7 @@ Análisis: Esta desviación es característica de los frameworks empresariales. 
 C. Dimensión: Herencia
 Valores Observados: Se observa una convergencia total en valores mínimos (DIT Q3 = 1 y NOC Q3 = 0).
 
-Análisis: Los tres proyectos (Broadleaf, Oxalis, Shopizer) muestran una jerarquía casi plana. La anomalía sería encontrar clases con un DIT > 3, lo cual es inexistente en la muestra, confirmando una clara preferencia por la composición sobre la herencia.
+Análisis: Los tres proyectos (Broadleaf, Oxalis, Shopizer (sm-core)) muestran una jerarquía casi plana. La anomalía sería encontrar clases con un DIT > 3, lo cual es inexistente en la muestra, confirmando una clara preferencia por la composición sobre la herencia.
 
 D. Dimensión: Acoplamiento
 Valores Observados: El acoplamiento global (CBO Q3 = 4,44) es notablemente sano, situándose muy por debajo del límite de alarma de 8,0.
@@ -63,7 +63,7 @@ En nuestra comparativa, observamos una convergencia notable en métricas estruct
 
 Sin embargo, en métricas de complejidad como WMC, la convergencia es menor:
 
-Mientras que en Oxalis el Q3 es 11, en Broadleaf es 15 y en Shopizer sube a 19.
+Mientras que en Oxalis el Q3 es 11, en Broadleaf es 15 y en ShShopizer (sm-core) opizer sube a 19.
 
 La mediana suele mantenerse estable (cerca de valores bajos), pero la media aritmética tiende a dispararse en proyectos grandes como Broadleaf debido a la presencia de "God Classes" o servicios muy densos que actúan como valores atípicos (outliers), sesgando el promedio hacia arriba.
 
@@ -93,6 +93,6 @@ Lead Time para corrección de bugs: Cuánto tiempo pasa desde que se detecta una
 Cobertura de tests: Relación entre las líneas de código lógicas (LLOC) y las líneas ejecutadas por pruebas unitarias.
 
 10. Conclusión y Cierre del Proyecto Grupal
-Como cierre de esta experiencia de medición, el grupo concluye que la aplicación sistemática de métricas orientadas a objetos es una práctica indispensable para garantizar la sostenibilidad del software a largo plazo. A través del análisis comparativo de proyectos de diferentes escalas como Broadleaf, Shopizer y Oxalis, hemos aprendido que la calidad no es un valor absoluto, sino que debe interpretarse dentro del contexto y dominio del sistema.
+Como cierre de esta experiencia de medición, el grupo concluye que la aplicación sistemática de métricas orientadas a objetos es una práctica indispensable para garantizar la sostenibilidad del software a largo plazo. A través del análisis comparativo de proyectos de diferentes escalas como Broadleaf, Shopizer (sm-core) y Oxalis, hemos aprendido que la calidad no es un valor absoluto, sino que debe interpretarse dentro del contexto y dominio del sistema.
 
 La integración de herramientas de análisis estático como SourceMeter nos ha permitido identificar patrones de diseño y anomalías que pasarían desapercibidas en una revisión de código convencional. La metodología de media ponderada por NCLOC ha resultado clave para establecer intervalos de validación realistas, demostrando que los proyectos de mayor envergadura actúan como referentes de la complejidad permitida en el grupo. En definitiva, esta práctica nos ha proporcionado una visión crítica sobre la importancia de controlar el acoplamiento y la complejidad desde las fases tempranas del desarrollo, consolidando el uso de indicadores estadísticos como una competencia fundamental para cualquier arquitecto de sistemas software.
