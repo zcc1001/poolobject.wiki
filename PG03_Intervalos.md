@@ -16,7 +16,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |------------------|---------|---------|---------|---------|---------|---------|----------|
 |  Ricardo Sevilla Soba                |     4-19    |    3-15     |    0-4     |    0-2     |    0-3     |     0-0    |    22-96,25 |
 |  Miguel Ángel Jódar de la Torre      |     1-15    |    1-8     |   0-4      |  0-3       |     0-1    |    0-0     |     9-66     |
-|           Guillermo       |    4,75-11     |  7-15,25       |  3-7       | 0-2        |  0-1       |    0-0     |          |
+|           Guillermo       |    2-11     |  4-17       |  2-9       | 0-2        |  0-2       |    0-0     |          |
 |                  |         |         |         |         |         |         |          |
 
         
