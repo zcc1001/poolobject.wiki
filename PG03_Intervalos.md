@@ -25,7 +25,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos |    NA     |    NM     |    NOS    |    TLLOC   |
 |------------------|-----------|-----------|-----------|------------|
-|  Ricardo Sevilla Soba                |           |           |           |            |
+|  Ricardo Sevilla Soba                |    0-0       |     3-18      |     6-50      |      22-96,25      |
 |                  |           |           |           |            |
 |                  |           |           |           |            |
 |                  |           |           |           |            |
