@@ -38,7 +38,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |------------------|----------|----------|
 |  Ricardo Sevilla Soba                |       1-1   |    2-7|
 |       Miguel Ángel Jódar de la Torre           |     1-1     |    3-6      |
-|        Guillermo          |    1-3      |          |
+|        Guillermo          |    1-3      |     18340     |
 |                  |          |          |
 
 
