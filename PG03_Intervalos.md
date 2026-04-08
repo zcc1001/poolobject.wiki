@@ -42,6 +42,12 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |                  |          |          |
 
 
+### Conclusión
+Ricardo Sevilla Soba
+Miguel Ángel Jódar de la Torre
+Guillermo Fernández Golpe
+La realización de esta práctica ha permitido aplicar de forma empírica el proceso de medición sobre un proyecto Java real de calidad contrastada como es Oxalis. Los valores obtenidos para las métricas de Chidamber y Kemerer Lorenz y Kidd y Robert Martin se sitúan en rangos razonables y coherentes con los umbrales recomendados por SourceMeter lo que confirma la buena salud general del código. Se ha comprobado que métricas como CBO o RFC reflejan fielmente la naturaleza del proyecto ya que al tratarse de un middleware de integración presenta un acoplamiento entre clases algo superior a la media. La comparación con los intervalos del resto de compañeros muestra una convergencia notable en métricas de complejidad como V(G) lo que sugiere que estos estadísticos son robustos independientemente del proyecto analizado. En definitiva el uso de percentiles Q1-Q3 ponderados por NCLOC constituye un método sencillo y efectivo para establecer umbrales de calidad adaptados al contexto real de cada proyecto.
+
 
 
 
