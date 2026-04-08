@@ -6,8 +6,8 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |------------------|----------|----------|---------|-----------|
 |  Ricardo Sevilla Soba                |     0-0     |    0-1    |     2-24    |      2-7     |
 |              Miguel Ángel Jódar de la Torre    |   0-0       |     1-5     |   2-36      |     65,75-672      |
-|            Guillermo      |          |          |         |           |
-|                  |          |          |         |     18340      |
+|            Guillermo      |          |          |         |      18340           |
+|                  |          |          |         |     |
 
 ### Métricas de clases
 **Chidamber y Kemerer**
