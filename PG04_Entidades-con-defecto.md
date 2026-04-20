@@ -11,12 +11,12 @@ C6: Otras consultas aplicadas para la detección.
 
 | C1: Defecto | C2: Tipo | C3: Entidad | C4: Líneas | C5: Métricas | C6: Observaciones |
 |------------|----------|------------|-----------|-------------|------------------|
-| God Class | Clase | AbstractXYItemRenderer | 1-1200 | NLOC alto, NOM alto, LCOM alto | Detectado con InCode |
-| Feature Envy | Método | XYItemRenderer.drawItem() | 200-350 | CBO alto, LCOM bajo | Acceso intensivo a otras clases |
-| Data Class | Clase | GradientXYBarPainter | 1-200 | NOA alto, baja lógica | Uso de getters/setters |
-| Data Clumps | Método | StatisticalBarRenderer | 100-200 | NP repetido | Parámetros repetidos |
-| Duplicación | Método | XYLineAndShapeRenderer | 300-400 | Código duplicado | Detectado como duplicación interna |
-| Long Method | Método | BoxAndWhiskerRenderer.draw() | 150-400 | NLOC alto, VG alto | Método largo y complejo |
+God Class | Clase | org.jfree.chart.renderer.xy.AbstractXYItemRenderer | [líneas + URL] | NLOC alto, NOM alto, LCOM alto | Detectado con InCode
+Feature Envy | Método | org.jfree.chart.renderer.category.StatisticalLineAndShapeRenderer.drawItem | [líneas + URL] | CBO alto, uso intensivo de datos externos | Detectado con InCode
+Data Class | Clase | org.jfree.chart.renderer.xy.GradientXYBarPainter | [líneas + URL] | NOA alto, baja lógica propia | Detectado con InCode
+Data Clumps | Clase o Método | org.jfree.chart.renderer.category.StatisticalBarRenderer | [líneas + URL] | NP repetido, grupos de parámetros recurrentes | Detectado con InCode
+Duplicación | Clase | org.jfree.chart.renderer.xy.XYLineAndShapeRenderer | [líneas + URL] | Código duplicado | Detectado con InCode
+Long Method | Método | [método real verificado en GitHub/InCode] | [líneas + URL] | NLOC alto, VG alto | Revisión manual apoyada en métricas
 
 
 ### Paquetes con defectos
