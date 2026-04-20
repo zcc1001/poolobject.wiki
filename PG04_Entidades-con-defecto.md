@@ -37,7 +37,7 @@ C6: Otras consultas aplicadas para la detección.
 | C1 | C2 | C3 | C4 | C5 | C6 |
 |----|----|----|----|----|----|
 | Data Class | Clase | org.jfree.chart.renderer.xy.GradientXYBarPainter | [Verificar en GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/GradientXYBarPainter.java) | NOA alto, baja lógica propia | Detectado con InCode; clase centrada principalmente en datos y comportamiento simple |
-| Data Class | Clase | org.jfree.chart.renderer.category.GradientBarPainter | Verificar en GitHub | NOA alto, baja complejidad funcional | Detectado con InCode; predominan atributos y comportamiento poco complejo |
+| Data Class | Clase | org.jfree.chart.renderer.category.GradientBarPainter | [Verificar en GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/GradientBarPainter.java) | NOA alto, baja complejidad funcional | Detectado con InCode; predominan atributos y comportamiento poco complejo |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
