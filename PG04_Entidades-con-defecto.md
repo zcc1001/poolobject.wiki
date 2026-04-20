@@ -9,15 +9,6 @@ C4: Rango de líneas de código donde aparece e hiperenlace al código fuente de
 C5: Conjunto de métricas e intervalos utilizados para su identificación si existen.
 C6: Otras consultas aplicadas para la detección.
 
-| C1: Defecto | C2: Tipo | C3: Entidad | C4: Líneas | C5: Métricas | C6: Observaciones |
-|------------|----------|------------|-----------|-------------|------------------|
-God Class | Clase | org.jfree.chart.renderer.xy.AbstractXYItemRenderer | [líneas + URL] | NLOC alto, NOM alto, LCOM alto | Detectado con InCode
-Feature Envy | Método | org.jfree.chart.renderer.category.StatisticalLineAndShapeRenderer.drawItem | [líneas + URL] | CBO alto, uso intensivo de datos externos | Detectado con InCode
-Data Class | Clase | org.jfree.chart.renderer.xy.GradientXYBarPainter | [líneas + URL] | NOA alto, baja lógica propia | Detectado con InCode
-Data Clumps | Clase o Método | org.jfree.chart.renderer.category.StatisticalBarRenderer | [líneas + URL] | NP repetido, grupos de parámetros recurrentes | Detectado con InCode
-Duplicación | Clase | org.jfree.chart.renderer.xy.XYLineAndShapeRenderer | [líneas + URL] | Código duplicado | Detectado con InCode
-Long Method | Método | [método real verificado en GitHub/InCode] | [líneas + URL] | NLOC alto, VG alto | Revisión manual apoyada en métricas
-
 
 ### Paquetes con defectos
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
