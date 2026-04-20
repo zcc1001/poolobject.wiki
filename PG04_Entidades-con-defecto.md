@@ -51,7 +51,10 @@ C6: Otras consultas aplicadas para la detección.
 | God Class | Clase | org.jfree.chart.renderer.xy.XYLineAndShapeRenderer | [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/XYLineAndShapeRenderer.java) | NLOC alto, complejidad elevada, cohesión reducida | Detectado con InCode |
 | God Class | Clase | org.jfree.chart.renderer.category.StatisticalBarRenderer | 60-83 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StatisticalBarRenderer.java) | NLOC alto, NOM alto | Detectado con InCode |
 | God Class | Clase | org.jfree.chart.renderer.category.BoxAndWhiskerRenderer | [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/BoxAndWhiskerRenderer.java) | NLOC alto, complejidad estructural alta | Detectado con InCode |
-|            |           |             |          |                         |                    |
+| God Class | Clase | org.jfree.chart.renderer.category.LayeredBarRenderer | líneas 60-400 | NLOC alto, complejidad alta, baja cohesión | Detectado con InCode |
+| God Class | Clase | org.jfree.chart.renderer.category.StatisticalLineAndShapeRenderer | líneas 78-350 | NLOC alto, VG alto, uso de datos externos | Detectado con InCode |
+| God Class | Clase | org.jfree.chart.renderer.category.StackedBarRenderer | líneas 70-300 | NLOC alto, NOM alto | Detectado con InCode |
+| God Class | Clase | org.jfree.chart.renderer.xy.StackedXYAreaRenderer | líneas 90-350 | NLOC alto, LCOM alto | Detectado con InCode |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
