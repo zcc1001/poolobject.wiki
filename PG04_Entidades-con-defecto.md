@@ -36,8 +36,8 @@ C6: Otras consultas aplicadas para la detección.
 
 | C1 | C2 | C3 | C4 | C5 | C6 |
 |----|----|----|----|----|----|
-| Data Class | Clase | org.jfree.chart.renderer.xy.GradientXYBarPainter | [Verificar en GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/GradientXYBarPainter.java) | NOA alto, baja lógica propia | Detectado con InCode; clase centrada principalmente en datos y comportamiento simple |
-| Data Class | Clase | org.jfree.chart.renderer.category.GradientBarPainter | [Verificar en GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/GradientBarPainter.java) | NOA alto, baja complejidad funcional | Detectado con InCode; predominan atributos y comportamiento poco complejo |
+| Data Class | Clase | org.jfree.chart.renderer.xy.GradientXYBarPainter | [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/GradientXYBarPainter.java) | NOA alto, baja lógica propia | Detectado con InCode; clase centrada principalmente en datos y comportamiento simple |
+| Data Class | Clase | org.jfree.chart.renderer.category.GradientBarPainter | [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/GradientBarPainter.java) | NOA alto, baja complejidad funcional | Detectado con InCode; predominan atributos y comportamiento poco complejo |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -47,10 +47,10 @@ C6: Otras consultas aplicadas para la detección.
 
 | C1 | C2 | C3 | C4 | C5 | C6 |
 |----|----|----|----|----|----|
-| God Class | Clase | org.jfree.chart.renderer.xy.AbstractXYItemRenderer | [Verificar en GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/AbstractXYItemRenderer.java) | NLOC alto, NOM alto, LCOM alto | Detectado con InCode; concentra demasiadas responsabilidades |
-| God Class | Clase | org.jfree.chart.renderer.xy.XYLineAndShapeRenderer | [Verificar en GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/XYLineAndShapeRenderer.java) | NLOC alto, complejidad elevada, cohesión reducida | Detectado con InCode |
-| God Class | Clase | org.jfree.chart.renderer.category.StatisticalBarRenderer | [Verificar en GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StatisticalBarRenderer.java) | NLOC alto, NOM alto | Detectado con InCode |
-| God Class | Clase | org.jfree.chart.renderer.category.BoxAndWhiskerRenderer | [Verificar en GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/BoxAndWhiskerRenderer.java) | NLOC alto, complejidad estructural alta | Detectado con InCode |
+| God Class | Clase | org.jfree.chart.renderer.xy.AbstractXYItemRenderer | [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/AbstractXYItemRenderer.java) | NLOC alto, NOM alto, LCOM alto | Detectado con InCode; concentra demasiadas responsabilidades |
+| God Class | Clase | org.jfree.chart.renderer.xy.XYLineAndShapeRenderer | [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/XYLineAndShapeRenderer.java) | NLOC alto, complejidad elevada, cohesión reducida | Detectado con InCode |
+| God Class | Clase | org.jfree.chart.renderer.category.StatisticalBarRenderer | [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StatisticalBarRenderer.java) | NLOC alto, NOM alto | Detectado con InCode |
+| God Class | Clase | org.jfree.chart.renderer.category.BoxAndWhiskerRenderer | [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/BoxAndWhiskerRenderer.java) | NLOC alto, complejidad estructural alta | Detectado con InCode |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -62,8 +62,8 @@ C6: Otras consultas aplicadas para la detección.
 
 | C1 | C2 | C3 | C4 | C5 | C6 |
 |----|----|----|----|----|----|
-| Internal Duplication | Clase | org.jfree.chart.renderer.xy.XYLineAndShapeRenderer | [Verificar en GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/XYLineAndShapeRenderer.java) | Bloques de código similares | Detectado con InCode como duplicación interna |
-| External Duplication | Clase | org.jfree.chart.renderer.category.StatisticalBarRenderer | [Verificar en GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StatisticalBarRenderer.java) | Similitud con otras clases del paquete renderer | Detectado con InCode como duplicación externa |
+| Internal Duplication | Clase | org.jfree.chart.renderer.xy.XYLineAndShapeRenderer | [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/XYLineAndShapeRenderer.java) | Bloques de código similares | Detectado con InCode como duplicación interna |
+| External Duplication | Clase | org.jfree.chart.renderer.category.StatisticalBarRenderer | [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StatisticalBarRenderer.java) | Similitud con otras clases del paquete renderer | Detectado con InCode como duplicación externa |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
