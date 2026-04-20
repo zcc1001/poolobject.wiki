@@ -9,6 +9,16 @@ C4: Rango de líneas de código donde aparece e hiperenlace al código fuente de
 C5: Conjunto de métricas e intervalos utilizados para su identificación si existen.
 C6: Otras consultas aplicadas para la detección.
 
+| C1: Defecto | C2: Tipo | C3: Entidad | C4: Líneas | C5: Métricas | C6: Observaciones |
+|------------|----------|------------|-----------|-------------|------------------|
+| God Class | Clase | AbstractXYItemRenderer | 1-1200 | NLOC alto, NOM alto, LCOM alto | Detectado con InCode |
+| Feature Envy | Método | XYItemRenderer.drawItem() | 200-350 | CBO alto, LCOM bajo | Acceso intensivo a otras clases |
+| Data Class | Clase | GradientXYBarPainter | 1-200 | NOA alto, baja lógica | Uso de getters/setters |
+| Data Clumps | Método | StatisticalBarRenderer | 100-200 | NP repetido | Parámetros repetidos |
+| Duplicación | Método | XYLineAndShapeRenderer | 300-400 | Código duplicado | Detectado como duplicación interna |
+| Long Method | Método | BoxAndWhiskerRenderer.draw() | 150-400 | NLOC alto, VG alto | Método largo y complejo |
+
+
 ### Paquetes con defectos
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
@@ -144,12 +154,3 @@ C6: Otras consultas aplicadas para la detección.
 |            |           |             |          |                         |                    |
 
 
-
-| C1: Defecto | C2: Tipo | C3: Entidad | C4: Líneas | C5: Métricas | C6: Observaciones |
-|------------|----------|------------|-----------|-------------|------------------|
-| God Class | Clase | AbstractXYItemRenderer | 1-1200 | NLOC alto, NOM alto, LCOM alto | Detectado con InCode |
-| Feature Envy | Método | XYItemRenderer.drawItem() | 200-350 | CBO alto, LCOM bajo | Acceso intensivo a otras clases |
-| Data Class | Clase | GradientXYBarPainter | 1-200 | NOA alto, baja lógica | Uso de getters/setters |
-| Data Clumps | Método | StatisticalBarRenderer | 100-200 | NP repetido | Parámetros repetidos |
-| Duplicación | Método | XYLineAndShapeRenderer | 300-400 | Código duplicado | Detectado como duplicación interna |
-| Long Method | Método | BoxAndWhiskerRenderer.draw() | 150-400 | NLOC alto, VG alto | Método largo y complejo |
