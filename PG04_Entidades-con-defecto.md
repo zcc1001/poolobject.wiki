@@ -60,10 +60,10 @@ C6: Otras consultas aplicadas para la detección.
 
 **Defectos dentro de clases -  Duplicación**
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| C1 | C2 | C3 | C4 | C5 | C6 |
+|----|----|----|----|----|----|
+| Internal Duplication | Clase | org.jfree.chart.renderer.xy.XYLineAndShapeRenderer | [Verificar en GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/XYLineAndShapeRenderer.java) | Bloques de código similares | Detectado con InCode como duplicación interna |
+| External Duplication | Clase | org.jfree.chart.renderer.category.StatisticalBarRenderer | [Verificar en GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StatisticalBarRenderer.java) | Similitud con otras clases del paquete renderer | Detectado con InCode como duplicación externa |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
