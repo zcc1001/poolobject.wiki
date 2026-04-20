@@ -42,7 +42,13 @@ C6: Otras consultas aplicadas para la detección.
 | God Class | Clase | org.jfree.chart.renderer.category.StatisticalLineAndShapeRenderer | líneas 78-350 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StatisticalLineAndShapeRenderer.java)| NLOC alto, VG alto, uso de datos externos | Detectado con InCode |
 | God Class | Clase | org.jfree.chart.renderer.category.StackedBarRenderer | líneas 70-300 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StackedBarRenderer.java)| NLOC alto, NOM alto | Detectado con InCode |
 | God Class | Clase | org.jfree.chart.renderer.xy.StackedXYAreaRenderer | líneas 90-350 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/StackedXYAreaRenderer.java)| NLOC alto, LCOM alto | Detectado con InCode |
-|            |           |             |          |                         |                    |
+God Class | Clase | org.jfree.chart.renderer.category.LayeredBarRenderer | líneas 60-400 | https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/LayeredBarRenderer.java#L60-L400 | NLOC alto, baja cohesión | Detectado con InCode
+
+God Class | Clase | org.jfree.chart.renderer.category.StatisticalLineAndShapeRenderer | líneas 78-350 | https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StatisticalLineAndShapeRenderer.java#L78-L350 | NLOC alto, VG alto | Detectado con InCode
+
+God Class | Clase | org.jfree.chart.renderer.category.StackedBarRenderer | líneas 70-300 | https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StackedBarRenderer.java#L70-L300 | NLOC alto, NOM alto | Detectado con InCode
+
+God Class | Clase | org.jfree.chart.renderer.xy.StackedXYAreaRenderer | líneas 90-350 | https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/StackedXYAreaRenderer.java#L90-L350 | NLOC alto, LCOM alto | Detectado con InCode
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 
