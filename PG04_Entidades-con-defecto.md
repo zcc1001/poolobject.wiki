@@ -45,10 +45,12 @@ C6: Otras consultas aplicadas para la detección.
 
 **Defectos dentro de clases- Complejidad innecesaria**
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| C1 | C2 | C3 | C4 | C5 | C6 |
+|----|----|----|----|----|----|
+| God Class | Clase | org.jfree.chart.renderer.xy.AbstractXYItemRenderer | Verificar en GitHub | NLOC alto, NOM alto, LCOM alto | Detectado con InCode; concentra demasiadas responsabilidades |
+| God Class | Clase | org.jfree.chart.renderer.xy.XYLineAndShapeRenderer | Verificar en GitHub | NLOC alto, complejidad elevada, cohesión reducida | Detectado con InCode |
+| God Class | Clase | org.jfree.chart.renderer.category.StatisticalBarRenderer | Verificar en GitHub | NLOC alto, NOM alto | Detectado con InCode |
+| God Class | Clase | org.jfree.chart.renderer.category.BoxAndWhiskerRenderer | Verificar en GitHub | NLOC alto, complejidad estructural alta | Detectado con InCode |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
