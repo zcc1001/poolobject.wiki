@@ -49,8 +49,8 @@ C6: Otras consultas aplicadas para la detección.
 |----|----|----|----|----|----|
 | God Class | Clase | org.jfree.chart.renderer.xy.AbstractXYItemRenderer | [Verificar en GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/AbstractXYItemRenderer.java) | NLOC alto, NOM alto, LCOM alto | Detectado con InCode; concentra demasiadas responsabilidades |
 | God Class | Clase | org.jfree.chart.renderer.xy.XYLineAndShapeRenderer | [Verificar en GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/XYLineAndShapeRenderer.java) | NLOC alto, complejidad elevada, cohesión reducida | Detectado con InCode |
-| God Class | Clase | org.jfree.chart.renderer.category.StatisticalBarRenderer | Verificar en GitHub | NLOC alto, NOM alto | Detectado con InCode |
-| God Class | Clase | org.jfree.chart.renderer.category.BoxAndWhiskerRenderer | Verificar en GitHub | NLOC alto, complejidad estructural alta | Detectado con InCode |
+| God Class | Clase | org.jfree.chart.renderer.category.StatisticalBarRenderer | [Verificar en GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StatisticalBarRenderer.java) | NLOC alto, NOM alto | Detectado con InCode |
+| God Class | Clase | org.jfree.chart.renderer.category.BoxAndWhiskerRenderer | [Verificar en GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/BoxAndWhiskerRenderer.java) | NLOC alto, complejidad estructural alta | Detectado con InCode |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
