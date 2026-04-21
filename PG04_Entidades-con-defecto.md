@@ -42,10 +42,10 @@ C6: Otras consultas aplicadas para la detección.
 | God Class | Clase | org.jfree.chart.renderer.category.StatisticalLineAndShapeRenderer | líneas 78-350 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StatisticalLineAndShapeRenderer.java)| NLOC alto, VG alto | Detectado con InCode |
 | God Class | Clase | org.jfree.chart.renderer.category.StackedBarRenderer | líneas 70-300 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StackedBarRenderer.java)| NLOC alto, NOM alto | Detectado con InCode |
 | God Class | Clase | org.jfree.chart.renderer.xy.StackedXYAreaRenderer | líneas 90-350 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/StackedXYAreaRenderer.java)| NLOC alto, LCOM alto | Detectado con InCode |
-|            |           |             |          |                         |                    |
+|  Lazy Class          |    Clase       |   ubu.gii.dass.c01.Reusable          |   líneas 3-8 URL GitHub       |    NLOC bajo, NOA = 0, NOM = 1, WMC muy bajo                     |    Detectado mediante revisión manual y validado con métricas; clase con responsabilidad mínima, sin atributos y con un único método simple                |
 |            |           |             |          |                         |                    |
 
-
+					
 
 **Defectos dentro de clases -  Duplicación**
 
@@ -138,11 +138,11 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
+|    Long Method        | Método          |    ubu.gii.dass.c01.Client.main(String[] arg)         |  líneas 9-32 URL GitHub        |    NLOC relativamente alto respecto al resto del proyecto, VG revisada manualmente	Detectado mediante inspección manual; el método concentra la secuencia principal del programa en una única unidad de código                     |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 
-
+				
