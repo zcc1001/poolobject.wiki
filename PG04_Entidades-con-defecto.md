@@ -53,8 +53,8 @@ C6: Otras consultas aplicadas para la detección.
 |----|----|----|----|----|----|
 | Internal Duplication | Clase | org.jfree.chart.renderer.xy.XYLineAndShapeRenderer | [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/XYLineAndShapeRenderer.java) | Bloques de código similares | Detectado con InCode como duplicación interna |
 | External Duplication | Clase | org.jfree.chart.renderer.category.StatisticalBarRenderer | [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StatisticalBarRenderer.java) | Similitud con otras clases del paquete renderer | Detectado con InCode como duplicación externa |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| External Duplication | Clase | org.jfree.chart.renderer.category.LineAndShapeRenderer| [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/LineAndShapeRenderer.java) | Similitud con otras clases del paquete renderer | Detectado con InCode como duplicación externa |
+| External Duplication | Clase | org.jfree.chart.renderer.category.GradientBarPainter| [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/GradientBarPainter.java) | Similitud con otras clases del paquete renderer | Detectado con InCode como duplicación externa |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 
@@ -77,7 +77,7 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 |Data Clump | Método|org.jfree.chart.renderer.category.GanttRenderer.drawTask|Líneas 377 - 506 [GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/GanttRenderer.java)| NP = 9 (Número de parámetros).VG ≈ 17 NLOC ≈ 110 |Se confirma el diagnóstico de inCode: los parámetros plot, domainAxis, rangeAxis, dataset, row y column se pasan juntos sistemáticamente, lo que indica una falta de abstracción de "Contexto de Dibujo"|
-|            |           |             |          |                         |                    |
+|Data Clump | Método| org.jfree.chart.renderer.xy.SamplingXYLineRenderer.startSeriesPass|Líneas 159 - 166 [GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/SamplingXYLineRenderer.java)| NP = 6 (Número de parámetros) |Se confirma el diagnóstico de inCode: con los parámetros dataset, series, firstItem, lastItem, pass, passCount|
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
