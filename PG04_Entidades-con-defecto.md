@@ -103,11 +103,7 @@ C6: Otras consultas aplicadas para la detección.
 | Feature Envy | Método | org.jfree.chart.renderer.category.StatisticalLineAndShapeRenderer.drawItem | líneas 120-250 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StatisticalLineAndShapeRenderer.java)| CBO alto, uso intensivo de datos externos | Detectado con InCode |
 | Feature Envy | Método | org.jfree.chart.renderer.xy.ClusteredXYBarRenderer.drawItem | líneas 150-280 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/ClusteredXYBarRenderer.java)| CBO alto, acceso frecuente a datos de otras clases | Detectado con InCode |
 |   Schizophrenic Class         |      Clase     |      org.jfree.chart.axis.NumberAxis       |  Líneas 1 - 855 [GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/NumberAxis.java)      |       TCC (Tight Class Cohesion) < 0.2: Cohesión extremadamente baja.
-
-
 WMC (Weighted Method Count) > 100: Elevada complejidad acumulada.
-
-
 ATFD (Access to Foreign Data) = Alto: Manipula datos de Plot, Range, AxisState, etc.                  |          inCode confirma que la interfaz pública es excesiva y fragmentada. La clase sufre una crisis de identidad al gestionar simultáneamente: 1) Cálculo de rangos, 2) Formateo de etiquetas, 3) Lógica de renderizado de marcas (ticks) y 4) Notificación de eventos. Viola el Principio de Responsabilidad Única (SRP).          |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
