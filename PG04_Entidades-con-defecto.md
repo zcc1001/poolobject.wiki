@@ -76,9 +76,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|        Data Clump    |     	Método      |      org.jfree.chart.renderer.category.GanttRenderer.drawTask       |   Líneas 377 - 506       |    (https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/GanttRenderer.drawTask.java)                      |   NP = 9 (Número de parámetros).
-VG ≈ 17 (Complejidad ciclomática).
-NLOC ≈ 110 (Líneas de código efectivas).                 |Se confirma el diagnóstico de inCode: los parámetros plot, domainAxis, rangeAxis, dataset, row y column se pasan juntos sistemáticamente, lo que indica una falta de abstracción de "Contexto de Dibujo"
+|Data Clump | Método|org.jfree.chart.renderer.category.GanttRenderer.drawTask|Líneas 377 - 506|    (https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/GanttRenderer.drawTask.java)|NP = 9 (Número de parámetros).VG ≈ 17 NLOC ≈ 110|Se confirma el diagnóstico de inCode: los parámetros plot, domainAxis, rangeAxis, dataset, row y column se pasan juntos sistemáticamente, lo que indica una falta de abstracción de "Contexto de Dibujo"
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
