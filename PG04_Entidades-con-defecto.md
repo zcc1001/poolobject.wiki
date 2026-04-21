@@ -76,7 +76,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|Data Clump | Método|org.jfree.chart.renderer.category.GanttRenderer.drawTask|Líneas 377 - 506 [URL GitHub] https://www.google.com/search?q=https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/GanttRenderer.java| NP = 9 (Número de parámetros).VG ≈ 17 NLOC ≈ 110 |Se confirma el diagnóstico de inCode: los parámetros plot, domainAxis, rangeAxis, dataset, row y column se pasan juntos sistemáticamente, lo que indica una falta de abstracción de "Contexto de Dibujo"|
+|Data Clump | Método|org.jfree.chart.renderer.category.GanttRenderer.drawTask|Líneas 377 - 506 [GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/GanttRenderer.java)| NP = 9 (Número de parámetros).VG ≈ 17 NLOC ≈ 110 |Se confirma el diagnóstico de inCode: los parámetros plot, domainAxis, rangeAxis, dataset, row y column se pasan juntos sistemáticamente, lo que indica una falta de abstracción de "Contexto de Dibujo"|
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -102,7 +102,7 @@ C6: Otras consultas aplicadas para la detección.
 |----|----|----|----|----|----|
 | Feature Envy | Método | org.jfree.chart.renderer.category.StatisticalLineAndShapeRenderer.drawItem | líneas 120-250 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StatisticalLineAndShapeRenderer.java)| CBO alto, uso intensivo de datos externos | Detectado con InCode |
 | Feature Envy | Método | org.jfree.chart.renderer.xy.ClusteredXYBarRenderer.drawItem | líneas 150-280 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/ClusteredXYBarRenderer.java)| CBO alto, acceso frecuente a datos de otras clases | Detectado con InCode |
-|   Schizophrenic Class         |      Clase     |      org.jfree.chart.axis.NumberAxis       |  Líneas 1 - 855 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/NumberAxis.java)       |       TCC (Tight Class Cohesion) < 0.2: Cohesión extremadamente baja.
+|   Schizophrenic Class         |      Clase     |      org.jfree.chart.axis.NumberAxis       |  Líneas 1 - 855 [GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/axis/NumberAxis.java)      |       TCC (Tight Class Cohesion) < 0.2: Cohesión extremadamente baja.
 
 
 WMC (Weighted Method Count) > 100: Elevada complejidad acumulada.
