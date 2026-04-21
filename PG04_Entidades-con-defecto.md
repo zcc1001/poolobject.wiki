@@ -138,7 +138,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|    Long Method        | Método          |    ubu.gii.dass.c01.Client.main(String[] arg)         |  líneas 9-32 URL GitHub        |    NLOC relativamente alto respecto al resto del proyecto, VG revisada manualmente	Detectado mediante inspección manual; el método concentra la secuencia principal del programa en una única unidad de código                     |                    |
+|    Long Method        | Método          |    ubu.gii.dass.c01.Client.main(String[] arg)         |  líneas 9-32 URL GitHub        |    NLOC relativamente alto respecto al resto del proyecto, VG revisada manualmente	                    |     Detectado mediante inspección manual; el método concentra la secuencia principal del programa en una única unidad de código                |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
