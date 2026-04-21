@@ -40,4 +40,4 @@ Fortalezas: Rapidez extrema e integración directa en entornos de desarrollo com
 
 Debilidades: Sus reglas suelen ser más genéricas y generan una mayor tasa de ruido (avisos de estilo mezclados con avisos de diseño). Carece de la profundidad arquitectónica de InCode para entender relaciones complejas entre grupos de clases.
 
-Nota final: Este análisis demuestra que la calidad de software no depende de una sola herramienta, sino de la combinación del análisis métrico objetivo y la interpretación arquitectónica subjetiva.
+Nota final: Este análisis demuestra que la calidad de software no depende de una sola herramienta, sino de la combinación del análisis métrico objetivo y la interpretación arquitectónica subjetiva. Utilizar múltiples herramientas de análisis mejora significativamente la detección de defectos, ya que permite contrastar resultados y reducir tanto falsos positivos como falsos negativos. Esta práctica refuerza la idea de que el análisis automático debe complementarse siempre con criterio técnico para obtener conclusiones fiables.
