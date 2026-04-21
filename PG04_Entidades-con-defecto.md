@@ -42,7 +42,7 @@ C6: Otras consultas aplicadas para la detección.
 | God Class | Clase | org.jfree.chart.renderer.category.StatisticalLineAndShapeRenderer | líneas 78-350 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StatisticalLineAndShapeRenderer.java)| NLOC alto, VG alto | Detectado con InCode |
 | God Class | Clase | org.jfree.chart.renderer.category.StackedBarRenderer | líneas 70-300 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/category/StackedBarRenderer.java)| NLOC alto, NOM alto | Detectado con InCode |
 | God Class | Clase | org.jfree.chart.renderer.xy.StackedXYAreaRenderer | líneas 90-350 [URL GitHub](https://github.com/jfree/jfreechart/blob/master/src/main/java/org/jfree/chart/renderer/xy/StackedXYAreaRenderer.java)| NLOC alto, LCOM alto | Detectado con InCode |
-|  Lazy Class          |    Clase       |   ubu.gii.dass.c01.Reusable          |   líneas 3-8 URL GitHub       |    NLOC bajo, NOA = 0, NOM = 1, WMC muy bajo                     |    Detectado mediante revisión manual y validado con métricas; clase con responsabilidad mínima, sin atributos y con un único método simple                |
+| Lazy Class | Clase | `ubu.gii.dass.c01.Reusable` | líneas 3-8 [URL GitHub](https://github.com/zcc1001/poolobject/blob/main/src/main/java/ubu/gii/dass/c01/Reusable.java) | NLOC bajo, NOA = 0, NOM = 1, WMC muy bajo | Entidad identificada mediante herramienta software de detección de defectos de diseño y contrastada con métricas. La clase presenta una responsabilidad mínima, no define atributos propios y solo contiene un método simple, por lo que se valida como candidata a Lazy Class tras revisión manual para descartar falso positivo.
 |            |           |             |          |                         |                    |
 
 					
@@ -138,7 +138,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|    Long Method        | Método          |    ubu.gii.dass.c01.Client.main(String[] arg)         |  líneas 9-32 URL GitHub        |    NLOC relativamente alto respecto al resto del proyecto, VG revisada manualmente	                    |     Detectado mediante inspección manual; el método concentra la secuencia principal del programa en una única unidad de código                |
+|    Long Method | Método | `ubu.gii.dass.c01.Client.main(String[] arg)` | líneas 9-32 [URL GitHub](https://github.com/zcc1001/poolobject/blob/main/src/main/java/ubu/gii/dass/c01/Client.java) | NLOC relativamente alto respecto al resto del proyecto, VG revisada como apoyo | Entidad identificada mediante herramienta software y apoyada en métricas de tamaño y complejidad. El método concentra en una sola unidad la secuencia principal del programa, incluyendo obtención del pool, adquisición de objetos, registro de uso y liberación, por lo que se valida como candidato a Long Method tras inspección manual.
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
